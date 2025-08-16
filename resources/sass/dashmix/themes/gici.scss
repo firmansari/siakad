@@ -1,0 +1,58 @@
+//
+// GICI Theme
+// --------------------------------------------------
+
+// Include base files
+@import 'base';
+
+// Generate color theme
+@include color-theme(
+  $theme-gici-primary,
+  $theme-gici-light,
+  $theme-gici-lighter,
+  $theme-gici-dark,
+  $theme-gici-darker,
+  $theme-gici-body-bg,
+  $theme-gici-body-bg-dark,
+  $theme-gici-body-bg-light,
+  $theme-gici-body-color,
+  $theme-gici-body-color-dark,
+  $theme-gici-body-color-light,
+  $theme-gici-link-color,
+  $theme-gici-link-hover-color,
+  $theme-gici-input-btn-focus-color,
+  $theme-gici-input-btn-focus-box-shadow,
+  $theme-gici-input-bg,
+  $theme-gici-input-color,
+  $theme-gici-input-border-color,
+  $theme-gici-input-focus-bg,
+  $theme-gici-input-focus-color,
+  $theme-gici-input-focus-border-color,
+  $theme-gici-header-bg,
+  $theme-gici-header-dark-bg,
+  $theme-gici-sidebar-bg,
+  $theme-gici-sidebar-dark-bg,
+  $theme-gici-side-overlay-bg,
+  $theme-gici-main-nav-link-icon-color,
+  $theme-gici-main-nav-link-hover-bg,
+  $theme-gici-main-nav-submenu-bg,
+  $theme-gici-main-nav-link-icon-dark-color,
+  $theme-gici-main-nav-link-dark-hover-bg,
+  $theme-gici-main-nav-submenu-dark-bg
+);
+
+@include color-theme-dark(
+  $theme-gici-primary,
+  $theme-gici-light,
+  $theme-gici-lighter,
+  $theme-gici-sidebar-dark-bg,
+  darken($theme-gici-sidebar-dark-bg, 5%),
+  $theme-gici-body-bg,
+  $theme-gici-body-bg-dark,
+  $theme-gici-body-bg-light,
+  $theme-gici-body-color,
+  $theme-gici-body-color-dark,
+  $theme-gici-body-color-light,
+  $theme-gici-link-color,
+  $theme-gici-link-hover-color
+);
